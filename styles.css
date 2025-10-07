@@ -1,0 +1,324 @@
+/* CSS BY Zachariah Strong */
+/* IMPORTED FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+/* CSS RESET */
+a, body, h1, h2, h3, h4, p, nav, img, section, ul {
+    font-family: "Playfair Display";
+}
+
+/* ROOT VARIABLES */
+:root {
+    --midnight-blue: #1F2A44;
+    --olive-green: #76885B;
+    --champagne-gold: #E5C185;
+    --linen: #F8F4EC;
+    --dark-charcoal: #2B2B2B;
+    --soft-white: #FAF9F6;
+    --font-heading: "Playfair Display";
+    --font-body: "Playfair Display";
+}
+/* GLOBAL STYLES (mobile first/small) */
+body {
+    
+    padding: 0;
+    margin: 0;
+ /*
+    overflow: hidden;
+    */
+    background-color: var(--linen);
+}
+header {
+    background-color: var(--midnight-blue);
+    margin: 0;
+
+}
+footer {
+    background-color: var(--midnight-blue);
+    color: var(--linen);
+
+    margin: 0;
+    text-align: center;
+    line-height: .5;
+}
+button {
+    background-color: var(--olive-green);
+    color: var(--linen);
+    align-items: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-color: var(--olive-green);
+    font-family: "Playfair Display";
+    width: 60%;
+    border-radius: 5px;
+    padding: 5px 0;
+    box-shadow: none;
+    border: none;
+}
+
+hr.solid {
+    border-top: 3px solid var(--champagne-gold);
+    width: 80%;
+}
+
+.navi {
+    list-style-type: none;
+    text-decoration: none;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;    
+    padding: 10px 0;
+    background-color: var(--champagne-gold);
+    color: var(--midnight-blue);
+    font-weight: bold;
+ 
+}
+
+
+   
+nav ul {
+
+}
+
+.textPad {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+}
+
+.greencard {
+    background-color: var(--olive-green);
+    color: var(--linen);
+    border-radius: 20px;
+    padding: 15px;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+.greencard-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 10px 16px;
+    box-sizing: border-box;
+}
+
+.whitecard {
+    background-color: var(--linen);
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, .2);
+    align-items: center;
+
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+  
+    border-radius: 20px;
+    text-align: center;
+    font-style: italic;
+    font-size: 1em;
+
+}
+
+.whitecard img {
+    width: 100%;
+    padding: 0px;
+    margin: 0;
+    border-radius: 20px;
+}
+
+.whitecard p {
+    padding: 10px;
+}
+.motto {
+    font-style: italic;
+}
+
+.hero {
+    align-items: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-size: 3.75em;
+    text-align: center;
+    color: var(--linen);
+}
+
+h2 {
+    font-size: 1em;
+    text-align: center;
+    color: var(--linen);
+
+}
+
+h3 {
+    font-size: 2em;
+    color: var(--midnight-blue);
+}
+
+.greencard h4 {
+    color: var(--linen);
+}
+
+h4 {
+    font-size: 2em;
+    color: var(--midnight-blue);
+}
+
+.social {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    list-style-type: none;
+    text-decoration: none;
+    color: var(--champagne-gold);
+
+}
+
+.contact {
+    padding: 20px;
+}
+.email {
+    color: var(--champagne-gold);
+    list-style-type: none;
+    text-decoration: none;
+
+}
+
+.phone {
+    list-style-type: none;
+    text-decoration: none;
+    color: var(--linen);
+}
+
+
+/* MEDIA QUERY (medium) */
+@media all and (min-width: 600px) {
+  body {  
+    /*
+    grid-template-columns: auto auto; */
+
+}
+.navi {
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.whitecard {
+    display: inline-block;
+    align-items: center;
+    width: 45%;
+    justify-content: center;
+
+}
+
+
+.greencard-section {
+    /*
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    */
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+}
+/*
+.greencard {
+    flex: 0 0 calc(50%-10px);
+
+}
+*/
+
+/* MEDIA QUERY (large) */
+@media all and (min-width: 800px) {
+    body {
+
+    }
+    header h1 {
+            text-align: center;
+    }
+
+    header h2 {
+        text-align: center;
+        
+    }
+
+    .hero {
+        width: 150px;
+    }
+
+    h1, h2 {
+        text-align: left;
+    }
+
+    .navi {
+        justify-content: flex-end;
+        gap: 100px;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        width: 100%;
+        font-size: 1.2em;
+    }
+
+    .greencard {
+        width: 45%;
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .greencard:nth-child(3) {
+        flex: 1 1 90%;
+    }
+
+    .whitecard {
+        width: auto;
+        margin: 20px;
+
+}
+}
+/* MEDIA QUERY (xl) */
+@media all and (min-width: 1200px) {
+body {
+    max-width: 1400px;
+}
+
+h1 {
+    font-size: 4em;
+}
+ h2 {
+    font-size: 1.5em;
+ }
+ section {
+    padding: 30px 80px;
+ }
+
+ footer {
+    padding: 40px 100px;
+ }
+
+.whitecard {
+        width: auto;
+        margin: 20px;
+
+}
+    .greencard:nth-child(3) {
+        flex: 1 1 70%;
+        width: 70%;
+    }
+   
+}
